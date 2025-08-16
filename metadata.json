@@ -1,0 +1,5 @@
+{
+  "name": "Gemini VM Cloud",
+  "description": "An application that uses AI to simulate a virtual machine management dashboard, allowing users to create, manage, and interact with virtual machines in a realistic, simulated environment.",
+  "requestFramePermissions": []
+}
